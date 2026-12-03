@@ -3,7 +3,7 @@ module github.com/uptime-com/uptime-mcp
 go 1.26.0
 
 require (
-	github.com/modelcontextprotocol/go-sdk v1.8.0
+	github.com/modelcontextprotocol/go-sdk v1.9.0
 	github.com/stretchr/testify v1.12.1
 	github.com/uptime-com/uptime-client-go/v2 v2.19.0
 	go.uber.org/fx v1.24.0
